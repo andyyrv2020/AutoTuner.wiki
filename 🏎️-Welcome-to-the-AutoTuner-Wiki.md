@@ -1,3 +1,5 @@
+# 🏎️ Welcome to the AutoTuner Wiki
+
 This wiki contains complete documentation for **AutoTuner**, a web application designed for managing cars, tuning parts, performance analysis, and AI-powered tuning recommendations.
 
 Use the navigation menu on the right to browse through the sections.
@@ -20,22 +22,22 @@ It helps users:
 
 ## 📚 Wiki Sections
 
-### 📄 [Installation](Installation)
+### 📄 [Installation](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%9B%A0%EF%B8%8F-Installation-Guide)
 Step-by-step instructions to install, configure, and run the project.
 
-### 📄 [Architecture](Architecture)
+### 📄 [Architecture](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%A7%B1-Architecture-Overview)
 Overview of the system structure, MVC layers, controllers, and services.
 
-### 📄 [Database](Database)
+### 📄 [Database](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%97%84%EF%B8%8F-Database-Overview)
 ERD diagram, table structure, and relationships.
 
-### 📄 [Features](Features)
+### 📄 [Features](https://github.com/andyyrv2020/AutoTuner/wiki/%E2%9C%A8-Features)
 Detailed explanation of every module in AutoTuner.
 
-### 📄 [AI System](AI_System)
+### 📄 [AI System](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%A4%96-AI-Recommendation-System)
 How the recommendation engine works and how GenAI was used.
 
-### 📄 [Changelog](Changelog)
+### 📄 [Changelog](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%93%9D-Changelog)
 Release history, updates, fixes, and upcoming features.
 
 ---
@@ -68,9 +70,9 @@ GenAI was used as a *development assistant*, not as a replacement for coding.
 
 If you're new here, start with:
 
-👉 [Installation](Installation)  
-👉 [Architecture](Architecture)  
-👉 [Database](Database)
+👉 [Installation](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%9B%A0%EF%B8%8F-Installation-Guide)  
+👉 [Architecture](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%A7%B1-Architecture-Overview)  
+👉 [Database](https://github.com/andyyrv2020/AutoTuner/wiki/%F0%9F%97%84%EF%B8%8F-Database-Overview)
 
 ---
 
