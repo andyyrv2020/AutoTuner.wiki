@@ -1,5 +1,3 @@
-# 🛠️ Installation Guide
-
 ## Requirements
 
 -   Windows 10/11
